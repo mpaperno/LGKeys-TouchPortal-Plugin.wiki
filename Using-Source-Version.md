@@ -22,3 +22,19 @@ Basically everything inside the `src` folder of this repository _is_ the plugin.
     * `"plugin_start_cmd": "%TP_PLUGIN_FOLDER%/LGKeys/main.py -l %TP_PLUGIN_FOLDER%/LGKeys/lgkeys.log --tpstart",`
 * Save the file.
 * (Re)start _TouchPortal_.  It should detect the new plugin and ask you if you'd like to start the command. Say yes, and you should be all set.
+
+## Further Details (for experimenters)
+
+You can test the plugin's client by running `main.py` from the `src` folder of this repository at a command prompt.
+For this to work properly, this plugin's `src/entry.tp` file must already be "installed" in the TP plugins folder
+as described above.
+
+TouchPortal also needs to be running, but make sure the _LGKeys Plugin_ is **stopped** from the TP Settings page.
+You do not want two copies of the client running at the same time. 
+
+Alternatively you could even remove the `plugin_start_cmd` line from the `entry.tp` file entirely, or you could change the command to point to `main.py` located in any other folder.
+
+* To build the plugin distribution or self-contained executable files (like in the released versions),
+the `PyInstaller` module is also required (`pip install pyinstaller`).
+* To install all the required Python modules at once, switch to the `build` directory of this repository and run
+    * `pip install -r requirements.txt`
