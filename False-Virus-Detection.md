@@ -4,4 +4,4 @@ This plugin is written in Python, which usually requires a specific version of P
 
 Unfortunately the produced executable files may trigger false virus detection in some AV software. This is **not** a virus in _LGKeys_ plugin or any of the bundled Python code. This _is_ a common problem with anything produced by _PyInstaller_. As for example [this Google search](https://www.google.com/search?q=pyinstaller+false+virus+detected) will show.
 
-If you do not feel comfortable using the pre-built code with virus warnings, or if your AV "won't let you," there is an alternative to run the plain-text Python version of this plugin. Please see the [Using Plugin Source Code Version](Using=Source-Version) page for more details.
+If you do not feel comfortable using the pre-built code with virus warnings, or if your AV "won't let you," there is an alternative to run the plain-text Python version of this plugin. Please see the [Using Plugin Source Code Version](/mpaperno/LGKeys-TouchPortal-Plugin/wiki/Using-Source-Version) page for more details.
