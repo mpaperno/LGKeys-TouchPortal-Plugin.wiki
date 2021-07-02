@@ -29,8 +29,8 @@ You can test the plugin's client by running `main.py` from the `src` folder of t
 For this to work properly, this plugin's `src/entry.tp` file must already be "installed" in the TP plugins folder
 as described above.
 
-TouchPortal also needs to be running, but make sure the _LGKeys Plugin_ is **stopped** from the TP Settings page.
-You do not want two copies of the client running at the same time. 
+_Touch Portal_ also needs to be running, but make sure the _LGKeys Plugin_ is **stopped** from the TP Settings page.
+You do not want two copies of the client running at the same time.
 
 Alternatively you could even remove the `plugin_start_cmd` line from the `entry.tp` file entirely, or you could change the command to point to `main.py` located in any other folder.
 

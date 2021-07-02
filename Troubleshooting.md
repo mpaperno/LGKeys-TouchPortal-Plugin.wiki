@@ -2,19 +2,19 @@
 
 There are 4 basic methods to figure out what a problem may be. In (somewhat) increasing order of complexity:
 
-1) In TouchPortal, select _"Logs"_ in the left bar, then look for messages in the log with
+1) In _Touch Portal_, select _"Logs"_ in the left bar, then look for messages in the log with
 the word "Plugin" after the time stamp. If everything is working properly, you should see a number of "LOG" type
 messages, and no errors. On the other hand, if the plugin couldn't start properly or has some other problem,
 there should be a useful error message in the log.  This log may have a lot of entries, so another useful feature is to
 select _"Log Errors Only"_ in the _"Current Log Level"_ selector on the right of the _Logs_ screen and then re-start TP
 or re-import the plugin.
 
-2) The LGKeys plugin also keeps its own log file. You can find this in your TouchPortal user data folder, which would be:
+2) The LGKeys plugin also keeps its own log file. You can find this in your _Touch Portal_ user data folder, which would be:
     * Windows: `C:\Users\<User_Name>\AppData\Roaming\TouchPortal\plugins\LGKeys`
     * Mac: `/Documents/TouchPortal/plugins/LGKeys`
 
     Look for a `lgkeys.log` file in that folder. If it does not exist, that means the plugin can't even start for some reason
-(check the TouchPortal log for possible reasons or see next step below). If it does exist, it will likely show useful information for further
+(check the _Touch Portal_ log for possible reasons or see next step below). If it does exist, it will likely show useful information for further
 troubleshooting.
 
 3) Try running the plugin manually:
@@ -35,7 +35,7 @@ troubleshooting.
     4. A new `lgkeys.log` should be generated which contains a lot more information (just like running with `-d` in #3 above). It may reveal obvious clues, or be useful to include when requesting assistance.
     5. Remember to remove the `-d` option from `entry.tp` once you're done, otherwise the plugin wastes time and your disk space with useless log messages.
 
-You can use the same technique of editing the `entry.tp` file to adjust other options like setting a game profiles directory (`-p`), and disable (`-q`) or reduce (`-w`) logging levels.  
+You can use the same technique of editing the `entry.tp` file to adjust other options like setting a game profiles directory (`-p`), and disable (`-q`) or reduce (`-w`) logging levels.
 
 
 ## Bugs and Support

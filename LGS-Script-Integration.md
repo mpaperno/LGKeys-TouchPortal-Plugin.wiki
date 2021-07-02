@@ -3,7 +3,7 @@
 This optional step provides closer integration with Logitech Gaming Software to allow the following features:
 * Quicker/more accurate profile switching.
 * Detection of current memory slot (M#) on keyboards and G13 keypad.
-* Sending G key/mouse button press events to TouchPortal.
+* Sending G key/mouse button press events to _Touch Portal_.
 
 Unfortunately this requires a special Lua script to be configured for each game profile (LGS allows for custom
 scripts in profiles). The good news is that I've provided a utility to automatically set up these scripts for all
@@ -29,7 +29,7 @@ from Explorer, but I recommend you use a command prompt). If using the source co
     Eg. `update_profiles --names "Default Profile" "My Game"`
     * Alternatively, you could copy all your profiles to a temporary directory first, then modify those versions (with the `-p` option above), and manually copy them back to the LGS profiles folder.
     * Run `update_profiles -h` to see all command line options.
-5. Restart the Logitech Gaming Software application (eg. from your Start menu), and TouchPortal or just the plugin
+5. Restart the Logitech Gaming Software application (eg. from your Start menu), and _Touch Portal_ or just the plugin
 itself (agin from the TP Settings screen).
 
 ## Option 2, insert script manually via script editor:
